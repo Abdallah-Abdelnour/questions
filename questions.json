@@ -1,0 +1,142 @@
+[
+ {
+  "id": 1,
+  "theme": "Python",
+  "question": "Quelle est la sortie de print(type(3)) ?",
+  "options": ["<class 'int'>", "<class 'str'>", "<class 'float'>", "<class 'bool'>"],
+  "reponse": "<class 'int'>"
+ },
+ {
+  "id": 2,
+  "theme": "Histoire",
+  "question": "En quelle année Christophe Colomb a-t-il découvert l'Amérique ?",
+  "options": ["1492", "1620", "1776", "1945"],
+  "reponse": "1492"
+ },
+ {
+  "id": 3,
+  "theme": "Python",
+  "question": "Quel mot-clé permet de définir une fonction en Python ?",
+  "options": ["function", "define", "def", "fun"],
+  "reponse": "def"
+ },
+ {
+  "id": 4,
+  "theme": "Python",
+  "question": "Quelle structure de données est immuable en Python ?",
+  "options": ["list", "dict", "set", "tuple"],
+  "reponse": "tuple"
+ },
+ {
+  "id": 5,
+  "theme": "Python",
+  "question": "Que retourne len('Bonjour') ?",
+  "options": ["6", "7", "8", "5"],
+  "reponse": "7"
+ },
+ {
+  "id": 6,
+  "theme": "Python",
+  "question": "Quel symbole est utilisé pour commenter une ligne en Python ?",
+  "options": ["//", "#", "/*", "--"],
+  "reponse": "#"
+ },
+ {
+  "id": 7,
+  "theme": "Python",
+  "question": "Quelle boucle est utilisée pour parcourir une liste ?",
+  "options": ["while", "for", "loop", "repeat"],
+  "reponse": "for"
+ },
+ {
+  "id": 8,
+  "theme": "Python",
+  "question": "Quel résultat donne 3 ** 2 en Python ?",
+  "options": ["6", "9", "8", "32"],
+  "reponse": "9"
+ },
+ {
+  "id": 9,
+  "theme": "Python",
+  "question": "Combien font 12 × 8 ?",
+  "options": ["96", "88", "108", "92"],
+  "reponse": "96"
+ },
+ {
+  "id": 10,
+  "theme": "Python",
+  "question": "Quelle est la racine carrée de 81 ?",
+  "options": ["7", "8", "9", "10"],
+  "reponse": "9"
+ },
+  {
+    "id": 11,
+    "theme": "Histoire",
+    "question": "Qui était le premier empereur des Français ?",
+    "options": ["Louis XIV", "Napoléon Bonaparte", "Charlemagne", "Jules César"],
+    "reponse": "Napoléon Bonaparte"
+  },
+  {
+    "id": 12,
+    "theme": "Histoire",
+    "question": "En quelle année a commencé la Première Guerre mondiale ?",
+    "options": ["1914", "1918", "1939", "1945"],
+    "reponse": "1914"
+  },
+  {
+    "id": 13,
+    "theme": "Histoire",
+    "question": "En quelle année a commencé la Seconde Guerre mondiale ?",
+    "options": ["1918", "1939", "1942", "1945"],
+    "reponse": "1939"
+  },
+  {
+    "id": 14,
+    "theme": "Histoire",
+    "question": "Qui a dirigé la France pendant la Révolution française comme roi ?",
+    "options": ["Louis XIV", "Louis XV", "Louis XVI", "Napoléon"],
+    "reponse": "Louis XVI"
+  },
+  {
+    "id": 15,
+    "theme": "Histoire",
+    "question": "Quel mur est tombé en 1989 ?",
+    "options": ["Le mur de Rome", "Le mur de Paris", "Le mur de Berlin", "Le mur de Moscou"],
+    "reponse": "Le mur de Berlin"
+  },
+  {
+    "id": 16,
+    "theme": "Histoire",
+    "question": "Qui était le chef militaire français pendant les conquêtes napoléoniennes ?",
+    "options": ["Charles de Gaulle", "Napoléon Bonaparte", "Louis XVI", "Voltaire"],
+    "reponse": "Napoléon Bonaparte"
+  },
+  {
+    "id": 17,
+    "theme": "Histoire",
+    "question": "Qui a prononcé l'appel du 18 juin 1940 ?",
+    "options": ["Napoléon", "Charles de Gaulle", "Winston Churchill", "François Mitterrand"],
+    "reponse": "Charles de Gaulle"
+  },
+  {
+    "id": 18,
+    "theme": "Histoire",
+    "question": "Quel événement marque le début de la Révolution française ?",
+    "options": ["La prise de la Bastille", "La bataille de Waterloo", "Le sacre de Napoléon", "Le traité de Versailles"],
+    "reponse": "La prise de la Bastille"
+  },
+  {
+    "id": 19,
+    "theme": "Histoire",
+    "question": "En quelle année la Révolution française a-t-elle commencé ?",
+    "options": ["1789", "1799", "1815", "1848"],
+    "reponse": "1789"
+  },
+  {
+    "id": 20,
+    "theme": "Python",
+    "question": "Quel est le type de données utilisé pour stocker une collection d'éléments non modifiables en Python ?",
+    "options": ["list", "dict", "set", "tuple"],
+    "reponse": "tuple"
+  }
+]
